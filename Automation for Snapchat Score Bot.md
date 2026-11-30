@@ -6,11 +6,11 @@
 
 <br/>
 
-<a href="https://share.google/h6oDVTgcuOEFKbOpx"><img height="48" alt="Explore project" src="https://img.shields.io/badge/🪐_EXPLORE_PROJECT-FFCB47?style=for-the-badge&labelColor=20283C"/></a>
+<a href="https://share.google/tkk0EPXgFUOq5K3t6"><img height="48" alt="Explore project" src="https://img.shields.io/badge/🪐_EXPLORE_PROJECT-FFCB47?style=for-the-badge&labelColor=20283C"/></a>
 &nbsp;
-<a href="https://share.google/h6oDVTgcuOEFKbOpx"><img height="48" alt="Automation resources" src="https://img.shields.io/badge/🧬_AUTOMATION_RESOURCES-74D3CE?style=for-the-badge&labelColor=20283C"/></a>
+<a href="https://share.google/tkk0EPXgFUOq5K3t6"><img height="48" alt="Automation resources" src="https://img.shields.io/badge/🧬_AUTOMATION_RESOURCES-74D3CE?style=for-the-badge&labelColor=20283C"/></a>
 &nbsp;
-<a href="https://share.google/h6oDVTgcuOEFKbOpx"><img height="48" alt="Setup guide" src="https://img.shields.io/badge/🧰_SETUP_GUIDE-C49AF2?style=for-the-badge&labelColor=20283C"/></a>
+<a href="https://share.google/tkk0EPXgFUOq5K3t6"><img height="48" alt="Setup guide" src="https://img.shields.io/badge/🧰_SETUP_GUIDE-C49AF2?style=for-the-badge&labelColor=20283C"/></a>
 
 <br/><br/>
 
